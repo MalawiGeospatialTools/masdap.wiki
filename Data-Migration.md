@@ -2,12 +2,12 @@ This documentation is based on [Olivier Dalang's SPC GeoNode migration](https://
 
 ### How to migrate from an existing standard Geonode install
 
-This section lists the steps done to migrate from an apt-get install of Geonode 2.4.1 (with Geoserver 2.7.4) to a fresh Masdap (GeoNode project) install. It is meant as a guide only as some steps may need some tweaking depending on your installation. Do not follow these steps if you don't understand what you're doing.
+This section lists the steps done to migrate from an apt-get install of Geonode 2.4.1 (with GeoServer 2.7.4) to a fresh MASDAP (GeoNode project) install (2.10.x with GeoFence). It is meant as a guide only as some steps may need some tweaking depending on your installation. Do not follow these steps if you don't understand what you're doing.
 
 #### Prerequisites
 
 - access to the original server
-- a new server for the install (can be the same than the first one if you don’t fear losing all data) - ideally linux but should be OK as long as it runs docker (64bits)
+- a new server for the install (with GeoNode installed with Docker)
 - an external hard-drive to copy data over
 
 #### On the old server
@@ -31,7 +31,7 @@ cp -r /usr/share/geoserver/data geodatadir
 
 #### On the new server
 
-Setup SPCGeonode by following the prerequisite and production steps on https://github.com/olivierdalang/SPCgeonode/tree/release up to (but not including) run the stack.
+Setup Geonode by following the prerequisite and production steps on https://github.com/olivierdalang/SPCgeonode/tree/release up to (but not including) run the stack.
 
 Then run these commands :
 
